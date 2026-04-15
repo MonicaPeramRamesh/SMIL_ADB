@@ -1,0 +1,19 @@
+{
+  "pipeline_type": "WORKSPACE",
+  "name": "Content Trending",
+  "libraries": [
+    {
+      "glob": {
+        "include": "/Workspace/Shared/DLT_Pipelines/Content Trending/transformations/**"
+      }
+    }
+  ],
+  "schema": "smil_schema",
+  "continuous": false,
+  "development": false,
+  "photon": true,
+  "channel": "CURRENT",
+  "catalog": "smil_dev_catalog",
+  "serverless": true,
+  "root_path": "/Workspace/Shared/DLT_Pipelines/Content Trending"
+}
